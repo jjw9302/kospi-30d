@@ -1,3 +1,4 @@
+[2026-11-30 12:46:36 KST] mode=10m     checked=7    diff=1    total=9520 latest=2026-11-30(5,140.92)
 [2026-11-30 11:42:34 KST] mode=10m     checked=7    diff=1    total=9520 latest=2026-11-30(5,093.12)
 [2026-11-30 10:35:46 KST] mode=10m     checked=7    diff=1    total=9520 latest=2026-11-30(5,079.72)
 [2026-11-30 09:11:13 KST] mode=10m     checked=7    diff=1    total=9520 latest=2026-11-30(5,053.73)
