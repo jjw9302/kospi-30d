@@ -1,3 +1,4 @@
+[2026-12-08 10:44:25 KST] mode=10m     checked=7    diff=1    total=9526 latest=2026-12-08(5,206.04)
 [2026-12-08 09:19:45 KST] mode=10m     checked=7    diff=1    total=9526 latest=2026-12-08(5,202.55)
 [2026-12-07 16:15:42 KST] mode=10m     checked=7    diff=1    total=9525 latest=2026-12-07(5,223.94)
 [2026-12-07 14:57:11 KST] mode=10m     checked=7    diff=1    total=9525 latest=2026-12-07(5,208.53)
@@ -47,4 +48,3 @@
 [2026-11-26 12:48:26 KST] mode=10m     checked=7    diff=1    total=9518 latest=2026-11-26(4,767.90)
 [2026-11-26 11:56:35 KST] mode=10m     checked=7    diff=1    total=9518 latest=2026-11-26(4,716.72)
 [2026-11-26 11:03:38 KST] mode=10m     checked=7    diff=1    total=9518 latest=2026-11-26(4,731.28)
-[2026-11-26 09:42:54 KST] mode=10m     checked=7    diff=1    total=9518 latest=2026-11-26(4,779.01)
